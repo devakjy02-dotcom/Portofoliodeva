@@ -1,0 +1,39 @@
+:root{--hijau:#12483f;--emas:#e3ac3f;--putih:#fff;--mint:#eef5f2;--teks:#24322f}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,sans-serif;color:var(--teks);background:var(--putih)}
+h1,h2,h3{font-weight:700;color:var(--hijau)}
+h1{font-size:clamp(2rem,5vw,3.2rem)} h2{font-size:1.9rem} h3{font-size:1.15rem;margin-top:1rem}
+.topbar{position:sticky;top:0;z-index:20;background:var(--putih);border-bottom:1px solid #dde8e4}
+.navbar-brand{font-weight:700}
+.logo{height:42px;margin-right:8px}
+.navbar-light .nav-link.active{color:var(--hijau);font-weight:600;border-bottom:3px solid var(--emas)}
+/* atap tenda bergelombang */
+.hero{background:var(--mint);padding:64px 0 90px;position:relative}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:-20px;height:20px;background:radial-gradient(circle at 20px 0,var(--mint) 20px,transparent 21px) 0 0/40px 20px}
+.hero-img{width:100%;height:360px;object-fit:cover;border-radius:180px 180px 8px 8px;background:#cfe0da}
+.btn-main,.btn-line{display:inline-block;padding:12px 24px;margin:8px 8px 0 0;border-radius:6px;font-weight:600;border:2px solid var(--hijau)}
+.btn-main{background:var(--hijau);color:#fff}
+.btn-line{color:var(--hijau)}
+.btn-main:hover{background:#0b302a;color:#fff;text-decoration:none}
+.btn-line:hover{background:var(--hijau);color:#fff;text-decoration:none}
+.block{padding:110px 0;scroll-margin-top:60px;text-align: center;}
+.block .p{text-align: center;}
+.block .row{justify-content:center}
+.block .box{display:flex;flex-direction:column;align-items:center;text-align:center}
+.lead-text{max-width:500px;margin-bottom:3rem}
+.block .box img{max-width:100%;width:220px;height:220px;object-fit:contain;padding:25px;object-position:center;margin:0 auto;}
+.band{background:var(--hijau);color:#fff;padding:70px 0}
+.band h2{color:#fff}
+.angka{font-size:2.5rem;font-weight:700;color:var(--emas)}
+label{margin:12px 0 4px;font-weight:600}
+.filter button{border:2px solid var(--hijau);background:none;color:var(--hijau);border-radius:6px;padding:6px 18px;margin:0 8px 24px 0}
+.filter .aktif{background:var(--hijau);color:#fff}
+.foto{border:0;padding:0;width:100%;cursor:zoom-in;background:#cfe0da}
+.foto img{width:100%;height:220px;object-fit:cover}
+.lightbox{position:fixed;inset:0;z-index:50;background:rgba(5,25,21,.92);display:flex;align-items:center;justify-content:center}
+.lightbox[hidden]{display:none}
+.lightbox img{max-width:90%;max-height:85%}
+.lightbox button{position:absolute;top:16px;right:24px;background:none;border:0;color:#fff;font-size:2.5rem}
+footer{background:#0b302a;color:#fff;padding:32px 0}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:30;width:56px;height:56px;border-radius:50%;background:#1f8f4e;color:#fff!important;display:flex;align-items:center;justify-content:center;font-size:30px}
+@media(max-width:767px){.hero-img{height:260px;margin-top:24px}.block{padding:52px 0}.foto img{height:140px}}
